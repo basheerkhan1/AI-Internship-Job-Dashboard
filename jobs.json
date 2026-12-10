@@ -213,7 +213,7 @@
     "url": "https://www.linkedin.com/jobs/view/4492660060",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:03:30Z"
+    "scanned": "2026-12-10T05:04:17Z"
   },
   {
     "company": "3M",
@@ -420,7 +420,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497733861",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:43Z"
+    "scanned": "2026-12-10T05:03:20Z"
   },
   {
     "company": "ACCA Careers",
@@ -429,7 +429,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497735777",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:43Z"
+    "scanned": "2026-12-10T05:03:20Z"
   },
   {
     "company": "ACCA Careers",
@@ -609,7 +609,7 @@
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Affirm",
@@ -618,7 +618,7 @@
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Affirm",
@@ -627,7 +627,7 @@
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Affirm",
@@ -789,7 +789,7 @@
     "url": "https://remoteOK.com/remote-jobs/remote-telehealth-endocrinologist-evenings-fridays-and-or-weekends-allara-1137709",
     "applied": false,
     "source": "remoteok",
-    "scanned": "2026-12-09T13:59:35Z"
+    "scanned": "2026-12-10T04:56:45Z"
   },
   {
     "company": "ALLETE",
@@ -852,7 +852,7 @@
     "url": "https://www.linkedin.com/jobs/view/4489120352",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:26Z"
+    "scanned": "2026-12-10T05:12:17Z"
   },
   {
     "company": "Allianz Life",
@@ -861,7 +861,16 @@
     "url": "https://www.linkedin.com/jobs/view/4484290500",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:41Z"
+    "scanned": "2026-12-10T05:02:02Z"
+  },
+  {
+    "company": "Allianz Life",
+    "role": "Summer 2027 AIM Hedging Analyst Internship | Fully Onsite",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/4491715878",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:02Z"
   },
   {
     "company": "Allianz Life",
@@ -871,15 +880,6 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-12-09T14:00:06Z"
-  },
-  {
-    "company": "Allianz Life",
-    "role": "Summer 2027 AIM Hedging Analyst Internship | Fully Onsite",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/4491715878",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:03:00Z"
   },
   {
     "company": "Allianz Life",
@@ -1041,7 +1041,7 @@
     "url": "https://www.linkedin.com/jobs/view/4461328238",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:34Z"
+    "scanned": "2026-12-10T05:02:08Z"
   },
   {
     "company": "Allied Solutions LLC",
@@ -1104,7 +1104,7 @@
     "url": "https://jobicy.com/jobs/168135-msme-business-analyst-intern",
     "applied": false,
     "source": "jobicy",
-    "scanned": "2026-12-09T13:59:35Z"
+    "scanned": "2026-12-10T04:56:45Z"
   },
   {
     "company": "Amazon",
@@ -1113,7 +1113,7 @@
     "url": "https://www.linkedin.com/jobs/view/4482732535",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:55Z"
+    "scanned": "2026-12-10T04:59:18Z"
   },
   {
     "company": "Amazon",
@@ -1140,7 +1140,7 @@
     "url": "https://www.linkedin.com/jobs/view/4482797340",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:04:33Z"
+    "scanned": "2026-12-10T05:06:03Z"
   },
   {
     "company": "American Express Global Business Travel",
@@ -1516,7 +1516,7 @@
     "url": "https://www.linkedin.com/jobs/view/4496993601",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:03:00Z"
+    "scanned": "2026-12-10T04:58:04Z"
   },
   {
     "company": "ARXG by Reconomy",
@@ -1753,21 +1753,21 @@
   },
   {
     "company": "Aspen Technology",
+    "role": "Software Development Intern - Digital Grid Management - Summer 2027",
+    "location": "Greater Minneapolis-St. Paul Area",
+    "url": "https://www.linkedin.com/jobs/view/4466236314",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:05:39Z"
+  },
+  {
+    "company": "Aspen Technology",
     "role": "Project Engineering Intern - Digital Grid Management - Summer 2027",
     "location": "Greater Minneapolis-St. Paul Area",
     "url": "https://www.linkedin.com/jobs/view/4466234350",
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-12-09T14:00:22Z"
-  },
-  {
-    "company": "Aspen Technology",
-    "role": "Software Development Intern - Digital Grid Management - Summer 2027",
-    "location": "Greater Minneapolis-St. Paul Area",
-    "url": "https://www.linkedin.com/jobs/view/4466236314",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-08T15:07:49Z"
   },
   {
     "company": "Associated Bank",
@@ -1849,6 +1849,15 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-07-11T11:00:57Z"
+  },
+  {
+    "company": "Atlas Copco Group",
+    "role": "Business Intelligence Intern - Rock Hill, SC",
+    "location": "South Carolina, United States",
+    "url": "https://www.linkedin.com/jobs/view/4487320453",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:05:04Z"
   },
   {
     "company": "Autter",
@@ -2073,7 +2082,7 @@
     "url": "https://www.linkedin.com/jobs/view/4476070626",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:43Z"
+    "scanned": "2026-12-10T05:03:20Z"
   },
   {
     "company": "BDO USA",
@@ -2082,7 +2091,7 @@
     "url": "https://www.linkedin.com/jobs/view/4465598081",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:45Z"
+    "scanned": "2026-12-10T05:10:24Z"
   },
   {
     "company": "BDO USA",
@@ -2127,7 +2136,7 @@
     "url": "https://www.linkedin.com/jobs/view/4462533638",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:31Z"
+    "scanned": "2026-12-10T04:59:53Z"
   },
   {
     "company": "Beckman Coulter Diagnostics",
@@ -2289,7 +2298,7 @@
     "url": "https://www.linkedin.com/jobs/view/4496772515",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:52Z"
+    "scanned": "2026-12-10T05:00:28Z"
   },
   {
     "company": "Blattner",
@@ -2383,6 +2392,15 @@
   },
   {
     "company": "BMO U.S.",
+    "role": "Middle Market M&amp;A Internship - Minneapolis, MN (Summer 2028)",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/4491594583",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:00Z"
+  },
+  {
+    "company": "BMO U.S.",
     "role": "Commercial Credit Analyst Internship - Minneapolis, MN (Summer 2027)- Rising Juniors Only",
     "location": "Minneapolis, MN",
     "url": "https://www.linkedin.com/jobs/view/4492748286",
@@ -2398,15 +2416,6 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-12-09T14:03:06Z"
-  },
-  {
-    "company": "BMO U.S.",
-    "role": "Middle Market M&amp;A Internship - Minneapolis, MN (Summer 2028)",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/4491594583",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T01:35:49Z"
   },
   {
     "company": "BMO U.S.",
@@ -2446,21 +2455,21 @@
   },
   {
     "company": "Boston Scientific",
+    "role": "Finance &amp; Accounting Emerging Leaders Program and Summer 2028 Finance Intern",
+    "location": "Maple Grove, MN",
+    "url": "https://www.linkedin.com/jobs/view/4497806876",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:02Z"
+  },
+  {
+    "company": "Boston Scientific",
     "role": "Software Engineer Intern",
     "location": "Arden Hills, MN",
     "url": "https://www.linkedin.com/jobs/view/4500048301",
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-12-09T01:35:27Z"
-  },
-  {
-    "company": "Boston Scientific",
-    "role": "Finance &amp; Accounting Emerging Leaders Program and Summer 2028 Finance Intern",
-    "location": "Maple Grove, MN",
-    "url": "https://www.linkedin.com/jobs/view/4497806876",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T01:35:51Z"
   },
   {
     "company": "Boston Scientific",
@@ -2874,7 +2883,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497463203",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:04:43Z"
+    "scanned": "2026-12-10T05:06:13Z"
   },
   {
     "company": "Brady Corporation",
@@ -3981,7 +3990,7 @@
     "url": "https://www.linkedin.com/jobs/view/4463556247",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:32Z"
+    "scanned": "2026-12-10T05:02:06Z"
   },
   {
     "company": "Burns &amp; McDonnell",
@@ -3990,7 +3999,7 @@
     "url": "https://www.linkedin.com/jobs/view/4464161432",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:58Z"
+    "scanned": "2026-12-10T05:02:45Z"
   },
   {
     "company": "Burns &amp; McDonnell",
@@ -4206,7 +4215,7 @@
     "url": "https://www.linkedin.com/jobs/view/4499495482",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T01:35:51Z"
+    "scanned": "2026-12-10T05:02:02Z"
   },
   {
     "company": "Cargill",
@@ -4421,6 +4430,15 @@
   },
   {
     "company": "Centene Corporation",
+    "role": "Strategic IT Portfolio Management Intern (Undergraduate Summer 2027)",
+    "location": "Missouri, United States",
+    "url": "https://www.linkedin.com/jobs/view/4500485899",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:12:17Z"
+  },
+  {
+    "company": "Centene Corporation",
     "role": "Data Analyst Undergraduate Summer Intern",
     "location": "Missouri, United States",
     "url": "https://www.linkedin.com/jobs/view/4497255118",
@@ -4480,7 +4498,7 @@
     "url": "https://www.linkedin.com/jobs/view/4495230513",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:19Z"
+    "scanned": "2026-12-10T05:00:32Z"
   },
   {
     "company": "Central Minnesota Jobs and Training Services, Inc.",
@@ -4489,7 +4507,7 @@
     "url": "https://www.linkedin.com/jobs/view/4495430518",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T01:40:07Z"
+    "scanned": "2026-12-10T05:10:28Z"
   },
   {
     "company": "Central Minnesota Jobs and Training Services, Inc.",
@@ -4839,7 +4857,7 @@
     "url": "https://www.linkedin.com/jobs/view/4478074249",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:30Z"
+    "scanned": "2026-12-10T05:02:04Z"
   },
   {
     "company": "CHS Inc.",
@@ -4983,7 +5001,7 @@
     "url": "https://www.linkedin.com/jobs/view/4483268353",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:45Z"
+    "scanned": "2026-12-10T05:10:24Z"
   },
   {
     "company": "Cirrus",
@@ -5055,7 +5073,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497126617",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:45Z"
+    "scanned": "2026-12-10T05:10:24Z"
   },
   {
     "company": "City of Minneapolis",
@@ -5073,7 +5091,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497255048",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:11Z"
+    "scanned": "2026-12-10T05:00:30Z"
   },
   {
     "company": "City of Roseville, MN",
@@ -5489,7 +5507,7 @@
     "url": "https://www.linkedin.com/jobs/view/4467999687",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:53Z"
+    "scanned": "2026-12-10T05:01:42Z"
   },
   {
     "company": "CoBank",
@@ -5957,7 +5975,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -5966,7 +5984,7 @@
     "url": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -5975,7 +5993,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -5984,7 +6002,7 @@
     "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -5993,7 +6011,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6002,7 +6020,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175429?gh_jid=8175429",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6011,7 +6029,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6020,7 +6038,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6029,7 +6047,7 @@
     "url": "https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6038,7 +6056,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6047,7 +6065,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6056,7 +6074,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6065,7 +6083,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6074,7 +6092,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6083,7 +6101,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6092,7 +6110,7 @@
     "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6101,7 +6119,7 @@
     "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6110,7 +6128,7 @@
     "url": "https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6119,7 +6137,7 @@
     "url": "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -6128,7 +6146,7 @@
     "url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Coinbase",
@@ -7147,7 +7165,7 @@
     "url": "https://www.linkedin.com/jobs/view/4496884561",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:04Z"
+    "scanned": "2026-12-10T04:57:29Z"
   },
   {
     "company": "CSM Corporation",
@@ -7255,7 +7273,7 @@
     "url": "https://www.linkedin.com/jobs/view/4469959044",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:19Z"
+    "scanned": "2026-12-10T05:11:42Z"
   },
   {
     "company": "Daikin Applied Americas",
@@ -7264,7 +7282,7 @@
     "url": "https://www.linkedin.com/jobs/view/4484095166",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:12Z"
+    "scanned": "2026-12-10T04:58:06Z"
   },
   {
     "company": "Daikin Applied Americas",
@@ -7340,21 +7358,21 @@
   },
   {
     "company": "Danfoss",
-    "role": "Product Management Intern",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/4483116175",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:02:34Z"
-  },
-  {
-    "company": "Danfoss",
     "role": "Software Engineering Intern",
     "location": "Minneapolis, MN",
     "url": "https://www.linkedin.com/jobs/view/4473546458",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:32Z"
+    "scanned": "2026-12-10T04:59:53Z"
+  },
+  {
+    "company": "Danfoss",
+    "role": "Product Management Intern",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/4483116175",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:08Z"
   },
   {
     "company": "Danfoss",
@@ -7956,7 +7974,7 @@
     "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Datadog",
@@ -7965,7 +7983,7 @@
     "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Datadog",
@@ -8226,7 +8244,7 @@
     "url": "https://www.linkedin.com/jobs/view/4490833266",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:27Z"
+    "scanned": "2026-12-10T05:08:39Z"
   },
   {
     "company": "DigiKey",
@@ -8512,7 +8530,7 @@
     "url": "https://www.linkedin.com/jobs/view/4460121415",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T01:35:49Z"
+    "scanned": "2026-12-10T05:02:00Z"
   },
   {
     "company": "Ecolab",
@@ -8593,7 +8611,7 @@
     "url": "https://www.linkedin.com/jobs/view/4489991344",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:19Z"
+    "scanned": "2026-12-10T05:11:42Z"
   },
   {
     "company": "Egan Company",
@@ -8602,7 +8620,7 @@
     "url": "https://www.linkedin.com/jobs/view/4488043222",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:32Z"
+    "scanned": "2026-12-10T05:02:06Z"
   },
   {
     "company": "Egan Company",
@@ -8611,7 +8629,7 @@
     "url": "https://www.linkedin.com/jobs/view/4487528686",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:32Z"
+    "scanned": "2026-12-10T05:02:06Z"
   },
   {
     "company": "Egan Company",
@@ -9250,7 +9268,7 @@
     "url": "https://www.linkedin.com/jobs/view/4465314411",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:33Z"
+    "scanned": "2026-12-10T05:09:14Z"
   },
   {
     "company": "Entegris",
@@ -9259,7 +9277,7 @@
     "url": "https://www.linkedin.com/jobs/view/4490368383",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:30Z"
+    "scanned": "2026-12-10T05:02:04Z"
   },
   {
     "company": "Entegris",
@@ -9268,7 +9286,7 @@
     "url": "https://www.linkedin.com/jobs/view/4490732995",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:12Z"
+    "scanned": "2026-12-10T04:58:06Z"
   },
   {
     "company": "Entegris",
@@ -9277,16 +9295,7 @@
     "url": "https://www.linkedin.com/jobs/view/4490531135",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:12Z"
-  },
-  {
-    "company": "Entegris",
-    "role": "Associate Product Manager Intern",
-    "location": "Chaska, MN",
-    "url": "https://www.linkedin.com/jobs/view/4490732994",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:02:34Z"
+    "scanned": "2026-12-10T04:58:06Z"
   },
   {
     "company": "Entegris",
@@ -9295,7 +9304,16 @@
     "url": "https://www.linkedin.com/jobs/view/4490514818",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:53Z"
+    "scanned": "2026-12-10T05:01:42Z"
+  },
+  {
+    "company": "Entegris",
+    "role": "Associate Product Manager Intern",
+    "location": "Chaska, MN",
+    "url": "https://www.linkedin.com/jobs/view/4490732994",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:08Z"
   },
   {
     "company": "Entegris",
@@ -9385,7 +9403,7 @@
     "url": "https://www.linkedin.com/jobs/view/4486199630",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:55Z"
+    "scanned": "2026-12-10T04:59:53Z"
   },
   {
     "company": "Entrust",
@@ -9403,7 +9421,7 @@
     "url": "https://www.linkedin.com/jobs/view/4489016610",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:32Z"
+    "scanned": "2026-12-10T04:59:53Z"
   },
   {
     "company": "Epic",
@@ -9412,7 +9430,7 @@
     "url": "https://www.linkedin.com/jobs/view/4489018485",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:32Z"
+    "scanned": "2026-12-10T04:59:53Z"
   },
   {
     "company": "Epic",
@@ -9610,7 +9628,7 @@
     "url": "https://www.linkedin.com/jobs/view/4485999675",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:43Z"
+    "scanned": "2026-12-10T05:09:14Z"
   },
   {
     "company": "Federal Reserve Bank of Minneapolis",
@@ -9619,7 +9637,7 @@
     "url": "https://www.linkedin.com/jobs/view/4486115287",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:19Z"
+    "scanned": "2026-12-10T05:11:42Z"
   },
   {
     "company": "Federal Reserve Bank of Minneapolis",
@@ -9646,7 +9664,7 @@
     "url": "https://www.linkedin.com/jobs/view/4464118826",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:11Z"
+    "scanned": "2026-12-10T05:11:05Z"
   },
   {
     "company": "Federated Insurance",
@@ -9727,7 +9745,7 @@
     "url": "https://www.linkedin.com/jobs/view/4490050317",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:43Z"
+    "scanned": "2026-12-10T05:03:20Z"
   },
   {
     "company": "Fivetran",
@@ -10214,7 +10232,7 @@
     "url": "https://www.linkedin.com/jobs/view/4491438667",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:30Z"
+    "scanned": "2026-12-10T05:02:04Z"
   },
   {
     "company": "General Dynamics Mission Systems",
@@ -10223,7 +10241,7 @@
     "url": "https://www.linkedin.com/jobs/view/4494391813",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:53Z"
+    "scanned": "2026-12-10T05:01:42Z"
   },
   {
     "company": "General Dynamics Mission Systems",
@@ -10232,7 +10250,7 @@
     "url": "https://www.linkedin.com/jobs/view/4489044774",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-08T15:05:46Z"
+    "scanned": "2026-12-10T05:01:42Z"
   },
   {
     "company": "General Dynamics Mission Systems",
@@ -10308,21 +10326,21 @@
   },
   {
     "company": "General Mills",
-    "role": "Internship - Digital &amp; Technology Associate",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/4448962050",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T01:39:15Z"
-  },
-  {
-    "company": "General Mills",
     "role": "Internship - Associate Brand Manager",
     "location": "Minneapolis, MN",
     "url": "https://www.linkedin.com/jobs/view/4448962051",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T01:35:57Z"
+    "scanned": "2026-12-10T05:02:08Z"
+  },
+  {
+    "company": "General Mills",
+    "role": "Internship - Digital &amp; Technology Associate",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/4448962050",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:08:37Z"
   },
   {
     "company": "General Mills",
@@ -10403,7 +10421,7 @@
     "url": "https://www.linkedin.com/jobs/view/4488255732",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:53Z"
+    "scanned": "2026-12-10T05:01:42Z"
   },
   {
     "company": "Geosyntec Consultants",
@@ -10547,7 +10565,7 @@
     "url": "https://www.linkedin.com/jobs/view/4465911072",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:52Z"
+    "scanned": "2026-12-10T05:02:10Z"
   },
   {
     "company": "Graco",
@@ -10556,7 +10574,7 @@
     "url": "https://www.linkedin.com/jobs/view/4463493696",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:47Z"
+    "scanned": "2026-12-10T05:10:26Z"
   },
   {
     "company": "Graco",
@@ -10565,7 +10583,7 @@
     "url": "https://www.linkedin.com/jobs/view/4463055746",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:53Z"
+    "scanned": "2026-12-10T05:01:42Z"
   },
   {
     "company": "Graco",
@@ -10574,7 +10592,7 @@
     "url": "https://www.linkedin.com/jobs/view/4466934118",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:09Z"
+    "scanned": "2026-12-10T05:08:37Z"
   },
   {
     "company": "Graco",
@@ -11184,7 +11202,7 @@
     "url": "https://www.linkedin.com/jobs/view/4490390486",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:12Z"
+    "scanned": "2026-12-10T04:58:06Z"
   },
   {
     "company": "Hennepin County",
@@ -11233,6 +11251,51 @@
   },
   {
     "company": "Hewlett Packard Enterprise",
+    "role": "Software Engineer Intern",
+    "location": "Bloomington, MN",
+    "url": "https://www.linkedin.com/jobs/view/4490603557",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T04:59:18Z"
+  },
+  {
+    "company": "Hewlett Packard Enterprise",
+    "role": "Cloud Engineer Intern",
+    "location": "Bloomington, MN",
+    "url": "https://www.linkedin.com/jobs/view/4490614335",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:11:42Z"
+  },
+  {
+    "company": "Hewlett Packard Enterprise",
+    "role": "HPC AI Systems Administrator Intern",
+    "location": "Bloomington, MN",
+    "url": "https://www.linkedin.com/jobs/view/4490622029",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:00:32Z"
+  },
+  {
+    "company": "Hewlett Packard Enterprise",
+    "role": "Infrastructure Deployment Automation Intern",
+    "location": "Bloomington, MN",
+    "url": "https://www.linkedin.com/jobs/view/4490612386",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:06:11Z"
+  },
+  {
+    "company": "Hewlett Packard Enterprise",
+    "role": "Product Management Intern (Master's/MBA)",
+    "location": "Bloomington, MN",
+    "url": "https://www.linkedin.com/jobs/view/4490608325",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:08:39Z"
+  },
+  {
+    "company": "Hewlett Packard Enterprise",
     "role": "Data Science Intern",
     "location": "Bloomington, MN",
     "url": "https://www.linkedin.com/jobs/view/4490601879",
@@ -11248,51 +11311,6 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-12-09T14:01:55Z"
-  },
-  {
-    "company": "Hewlett Packard Enterprise",
-    "role": "Software Engineer Intern",
-    "location": "Bloomington, MN",
-    "url": "https://www.linkedin.com/jobs/view/4490603557",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:01:49Z"
-  },
-  {
-    "company": "Hewlett Packard Enterprise",
-    "role": "Cloud Engineer Intern",
-    "location": "Bloomington, MN",
-    "url": "https://www.linkedin.com/jobs/view/4490614335",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:06:19Z"
-  },
-  {
-    "company": "Hewlett Packard Enterprise",
-    "role": "HPC AI Systems Administrator Intern",
-    "location": "Bloomington, MN",
-    "url": "https://www.linkedin.com/jobs/view/4490622029",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:01:51Z"
-  },
-  {
-    "company": "Hewlett Packard Enterprise",
-    "role": "Infrastructure Deployment Automation Intern",
-    "location": "Bloomington, MN",
-    "url": "https://www.linkedin.com/jobs/view/4490612386",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:05:35Z"
-  },
-  {
-    "company": "Hewlett Packard Enterprise",
-    "role": "Product Management Intern (Master's/MBA)",
-    "location": "Bloomington, MN",
-    "url": "https://www.linkedin.com/jobs/view/4490608325",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:05:27Z"
   },
   {
     "company": "Hewlett Packard Enterprise",
@@ -11871,7 +11889,7 @@
     "url": "https://www.linkedin.com/jobs/view/4456531060",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:55Z"
+    "scanned": "2026-12-10T05:00:30Z"
   },
   {
     "company": "IBM",
@@ -11880,7 +11898,7 @@
     "url": "https://www.linkedin.com/jobs/view/4496130444",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:58Z"
+    "scanned": "2026-12-10T05:02:45Z"
   },
   {
     "company": "IBM",
@@ -12096,7 +12114,7 @@
     "url": "https://www.linkedin.com/jobs/view/4480733477",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:32Z"
+    "scanned": "2026-12-10T05:02:06Z"
   },
   {
     "company": "IDEAS",
@@ -12186,7 +12204,7 @@
     "url": "https://www.linkedin.com/jobs/view/4477579429",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:29Z"
+    "scanned": "2026-12-10T05:08:39Z"
   },
   {
     "company": "IDEMIA Public Security",
@@ -12195,16 +12213,7 @@
     "url": "https://www.linkedin.com/jobs/view/4480471514",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:11Z"
-  },
-  {
-    "company": "IDEMIA Public Security",
-    "role": "Information Technology Internship",
-    "location": "Eden Prairie, MN",
-    "url": "https://www.linkedin.com/jobs/view/4489581566",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:00:52Z"
+    "scanned": "2026-12-10T05:11:05Z"
   },
   {
     "company": "IDEMIA Public Security",
@@ -12213,7 +12222,16 @@
     "url": "https://www.linkedin.com/jobs/view/4476244440",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:52Z"
+    "scanned": "2026-12-10T05:00:28Z"
+  },
+  {
+    "company": "IDEMIA Public Security",
+    "role": "Information Technology Internship",
+    "location": "Eden Prairie, MN",
+    "url": "https://www.linkedin.com/jobs/view/4489581566",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:00:28Z"
   },
   {
     "company": "IDEMIA Public Security",
@@ -12276,7 +12294,7 @@
     "url": "https://www.linkedin.com/jobs/view/4468696212",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:32Z"
+    "scanned": "2026-12-10T04:59:53Z"
   },
   {
     "company": "Imagine",
@@ -12384,7 +12402,7 @@
     "url": "https://www.linkedin.com/jobs/view/4463144284",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-08T15:10:25Z"
+    "scanned": "2026-12-10T05:12:54Z"
   },
   {
     "company": "Impiricus",
@@ -12908,7 +12926,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497620535",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:45Z"
+    "scanned": "2026-12-10T05:10:24Z"
   },
   {
     "company": "ISD 622",
@@ -14006,7 +14024,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497840525",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:26Z"
+    "scanned": "2026-12-10T04:59:18Z"
   },
   {
     "company": "Keep Going Athletics",
@@ -14078,7 +14096,7 @@
     "url": "https://www.linkedin.com/jobs/view/4495420951",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:47Z"
+    "scanned": "2026-12-10T05:10:26Z"
   },
   {
     "company": "KinKeeper AI",
@@ -14573,7 +14591,7 @@
     "url": "https://www.linkedin.com/jobs/view/4499464516",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:12Z"
+    "scanned": "2026-12-10T04:58:06Z"
   },
   {
     "company": "KLN Family Brands",
@@ -14582,7 +14600,7 @@
     "url": "https://www.linkedin.com/jobs/view/4494676630",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T01:35:59Z"
+    "scanned": "2026-12-10T05:02:10Z"
   },
   {
     "company": "KLN Family Brands",
@@ -14609,7 +14627,7 @@
     "url": "https://www.linkedin.com/jobs/view/4490144299",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:19Z"
+    "scanned": "2026-12-10T05:11:42Z"
   },
   {
     "company": "Knobelsdorff",
@@ -14618,7 +14636,7 @@
     "url": "https://www.linkedin.com/jobs/view/4499337030",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:32Z"
+    "scanned": "2026-12-10T05:02:06Z"
   },
   {
     "company": "Knobelsdorff",
@@ -15049,7 +15067,7 @@
     "url": "https://www.linkedin.com/jobs/view/4481972037",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T01:35:49Z"
+    "scanned": "2026-12-10T05:02:00Z"
   },
   {
     "company": "Leidos",
@@ -15121,7 +15139,16 @@
     "url": "https://www.linkedin.com/jobs/view/4497342630",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:41Z"
+    "scanned": "2026-12-10T05:02:10Z"
+  },
+  {
+    "company": "Life Time Inc.",
+    "role": "Workday Technology Intern",
+    "location": "Chanhassen, MN",
+    "url": "https://www.linkedin.com/jobs/view/4497336950",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:10:26Z"
   },
   {
     "company": "Life Time Inc.",
@@ -15143,15 +15170,6 @@
   },
   {
     "company": "Life Time Inc.",
-    "role": "Workday Technology Intern",
-    "location": "Chanhassen, MN",
-    "url": "https://www.linkedin.com/jobs/view/4497336950",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:05:47Z"
-  },
-  {
-    "company": "Life Time Inc.",
     "role": "LT Creative Intern",
     "location": "Chanhassen, MN",
     "url": "https://www.linkedin.com/jobs/view/4497344635",
@@ -15166,7 +15184,7 @@
     "url": "https://www.linkedin.com/jobs/view/4492654475",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:03:48Z"
+    "scanned": "2026-12-10T05:05:04Z"
   },
   {
     "company": "Limex",
@@ -16166,7 +16184,7 @@
     "url": "https://www.linkedin.com/jobs/view/4486834675",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:19Z"
+    "scanned": "2026-12-10T05:11:42Z"
   },
   {
     "company": "Mayo Clinic",
@@ -16418,7 +16436,7 @@
     "url": "https://www.linkedin.com/jobs/view/4473016615",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:32Z"
+    "scanned": "2026-12-10T05:02:06Z"
   },
   {
     "company": "McGough",
@@ -16710,12 +16728,30 @@
   },
   {
     "company": "Michael Foods",
+    "role": "Microsoft 365 &amp; Power Platform Intern - Summer 2027",
+    "location": "Hopkins, MN",
+    "url": "https://www.linkedin.com/jobs/view/4500497523",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:11:42Z"
+  },
+  {
+    "company": "Michael Foods",
     "role": "Continuous Improvement Engineer Internship",
     "location": "Gaylord, MN",
     "url": "https://www.linkedin.com/jobs/view/4500094499",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:12Z"
+    "scanned": "2026-12-10T04:58:06Z"
+  },
+  {
+    "company": "Michael Foods",
+    "role": "SAP Programming/ABAP Intern - Summer 2027",
+    "location": "Hopkins, MN",
+    "url": "https://www.linkedin.com/jobs/view/4500606287",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:12:56Z"
   },
   {
     "company": "Michael Foods",
@@ -16949,7 +16985,7 @@
     "url": "https://www.linkedin.com/jobs/view/4478622862",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-08T15:06:08Z"
+    "scanned": "2026-12-10T05:02:04Z"
   },
   {
     "company": "Molex",
@@ -16976,7 +17012,7 @@
     "url": "https://www.linkedin.com/jobs/view/4452009942",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:47Z"
+    "scanned": "2026-12-10T05:10:26Z"
   },
   {
     "company": "Mortenson",
@@ -17147,7 +17183,7 @@
     "url": "https://www.linkedin.com/jobs/view/4472081272",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:04:15Z"
+    "scanned": "2026-12-10T05:05:59Z"
   },
   {
     "company": "Motorola Solutions",
@@ -17202,6 +17238,15 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-08-24T20:22:42Z"
+  },
+  {
+    "company": "Neogen Corporation",
+    "role": "Engineering INTERNSHIP - Project Engineer",
+    "location": "Oakdale, MN",
+    "url": "https://www.linkedin.com/jobs/view/4499631065",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:06Z"
   },
   {
     "company": "Nerveli",
@@ -17318,7 +17363,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497545568",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:32Z"
+    "scanned": "2026-12-10T05:02:06Z"
   },
   {
     "company": "NorthOps",
@@ -17588,7 +17633,7 @@
     "url": "https://www.linkedin.com/jobs/view/4491962515",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:45Z"
+    "scanned": "2026-12-10T05:10:24Z"
   },
   {
     "company": "nu",
@@ -18317,7 +18362,7 @@
     "url": "https://www.linkedin.com/jobs/view/4498938356",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:58Z"
+    "scanned": "2026-12-10T04:58:41Z"
   },
   {
     "company": "Optum",
@@ -18416,7 +18461,7 @@
     "url": "https://www.linkedin.com/jobs/view/4493065044",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:11Z"
+    "scanned": "2026-12-10T05:00:32Z"
   },
   {
     "company": "Outreach",
@@ -18508,7 +18553,7 @@
     "url": "https://www.linkedin.com/jobs/view/4459873472",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:11Z"
+    "scanned": "2026-12-10T05:00:32Z"
   },
   {
     "company": "Packaging Corporation of America",
@@ -18793,7 +18838,7 @@
     "url": "https://www.linkedin.com/jobs/view/4448194872",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:27Z"
+    "scanned": "2026-12-10T05:08:39Z"
   },
   {
     "company": "Pentair",
@@ -18802,7 +18847,7 @@
     "url": "https://www.linkedin.com/jobs/view/4448199679",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:27Z"
+    "scanned": "2026-12-10T05:08:39Z"
   },
   {
     "company": "Pentair",
@@ -19099,7 +19144,7 @@
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Campus-Recruiting---Investment-Banking-Summer-Associate---Minneapolis_R-100651",
     "applied": false,
     "source": "workday",
-    "scanned": "2026-12-09T13:58:51Z"
+    "scanned": "2026-12-10T04:56:07Z"
   },
   {
     "company": "Piper Sandler",
@@ -19108,7 +19153,7 @@
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Campus-Recruiting---Investment-Banking-Summer-Associate---San-Francisco_R-100655",
     "applied": false,
     "source": "workday",
-    "scanned": "2026-12-09T13:58:51Z"
+    "scanned": "2026-12-10T04:56:07Z"
   },
   {
     "company": "Piper Sandler",
@@ -19117,7 +19162,7 @@
     "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Minneapolis--MN_R-100784",
     "applied": false,
     "source": "workday",
-    "scanned": "2026-12-09T13:58:51Z"
+    "scanned": "2026-12-10T04:56:07Z"
   },
   {
     "company": "Piper Sandler",
@@ -19333,7 +19378,7 @@
     "url": "https://www.linkedin.com/jobs/view/4494164154",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:29Z"
+    "scanned": "2026-12-10T05:08:39Z"
   },
   {
     "company": "Polar Semiconductor",
@@ -19666,7 +19711,7 @@
     "url": "https://www.linkedin.com/jobs/view/4472962646",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:07Z"
+    "scanned": "2026-12-10T05:08:37Z"
   },
   {
     "company": "Product Manager Accelerator",
@@ -20495,7 +20540,7 @@
     "url": "https://boards.greenhouse.io/relativity/jobs/8756352002?gh_jid=8756352002",
     "applied": false,
     "source": "greenhouse",
-    "scanned": "2026-12-09T13:58:50Z"
+    "scanned": "2026-12-10T04:56:06Z"
   },
   {
     "company": "Relativity",
@@ -20890,7 +20935,7 @@
     "url": "https://www.linkedin.com/jobs/view/4492535235",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T01:35:49Z"
+    "scanned": "2026-12-10T05:02:00Z"
   },
   {
     "company": "Ryan Companies US, Inc.",
@@ -22021,7 +22066,7 @@
     "url": "https://www.linkedin.com/jobs/view/4461794696",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:30Z"
+    "scanned": "2026-12-10T05:02:04Z"
   },
   {
     "company": "Scyntic",
@@ -22031,6 +22076,24 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-06-09T16:29:56Z"
+  },
+  {
+    "company": "Seagate Technology",
+    "role": "Electrical Engineering Summer Intern",
+    "location": "Shakopee, MN",
+    "url": "https://www.linkedin.com/jobs/view/4494894839",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:10:28Z"
+  },
+  {
+    "company": "Seagate Technology",
+    "role": "Hardware Engineering Design Summer Internship",
+    "location": "Shakopee, MN",
+    "url": "https://www.linkedin.com/jobs/view/4485553741",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:10:28Z"
   },
   {
     "company": "Seagate Technology",
@@ -22049,24 +22112,6 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-12-09T14:00:06Z"
-  },
-  {
-    "company": "Seagate Technology",
-    "role": "Hardware Engineering Design Summer Internship",
-    "location": "Shakopee, MN",
-    "url": "https://www.linkedin.com/jobs/view/4485553741",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:00:22Z"
-  },
-  {
-    "company": "Seagate Technology",
-    "role": "Electrical Engineering Summer Intern",
-    "location": "Shakopee, MN",
-    "url": "https://www.linkedin.com/jobs/view/4494894839",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:00:22Z"
   },
   {
     "company": "Seagate Technology",
@@ -22193,6 +22238,15 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-10-14T00:51:30Z"
+  },
+  {
+    "company": "Seagate Technology",
+    "role": "Manufacturing Execution Systems - Summer Intern",
+    "location": "Bloomington, MN",
+    "url": "https://www.linkedin.com/jobs/view/4498321851",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:16:30Z"
   },
   {
     "company": "Second Harvest Heartland",
@@ -22435,7 +22489,7 @@
     "url": "https://www.linkedin.com/jobs/view/4482371641",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:29Z"
+    "scanned": "2026-12-10T05:02:06Z"
   },
   {
     "company": "Siemens",
@@ -23050,7 +23104,7 @@
     "url": "https://www.linkedin.com/jobs/view/4485271427",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:55Z"
+    "scanned": "2026-12-10T04:59:18Z"
   },
   {
     "company": "Stirista",
@@ -23078,6 +23132,15 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-11-01T01:47:26Z"
+  },
+  {
+    "company": "Strategic Education, Inc",
+    "role": "Intern - Finance (Summer 2027)",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/4500431506",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:08:37Z"
   },
   {
     "company": "Strategic Education, Inc",
@@ -23238,7 +23301,7 @@
     "url": "https://www.linkedin.com/jobs/view/4496163169",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:15Z"
+    "scanned": "2026-12-10T05:10:28Z"
   },
   {
     "company": "Tactile Medical",
@@ -23247,7 +23310,7 @@
     "url": "https://www.linkedin.com/jobs/view/4496144918",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:17Z"
+    "scanned": "2026-12-10T05:11:40Z"
   },
   {
     "company": "Tactile Medical",
@@ -23256,7 +23319,70 @@
     "url": "https://www.linkedin.com/jobs/view/4496155415",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:12Z"
+    "scanned": "2026-12-10T04:58:06Z"
+  },
+  {
+    "company": "Tactile Medical",
+    "role": "Salesforce Software Engineer Intern",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/4496153546",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:11:05Z"
+  },
+  {
+    "company": "Tactile Medical",
+    "role": "Quality Systems Intern",
+    "location": "New Brighton, MN",
+    "url": "https://www.linkedin.com/jobs/view/4495403993",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:01:42Z"
+  },
+  {
+    "company": "Tactile Medical",
+    "role": "Quality Engineer Intern",
+    "location": "New Brighton, MN",
+    "url": "https://www.linkedin.com/jobs/view/4495447317",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:01:42Z"
+  },
+  {
+    "company": "Tactile Medical",
+    "role": "Finance Intern",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/4494592466",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:00Z"
+  },
+  {
+    "company": "Tactile Medical",
+    "role": "Supply Chain Intern",
+    "location": "New Brighton, MN",
+    "url": "https://www.linkedin.com/jobs/view/4495708762",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:04Z"
+  },
+  {
+    "company": "Tactile Medical",
+    "role": "Accounting Intern",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/4495415527",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:10:24Z"
+  },
+  {
+    "company": "Tactile Medical",
+    "role": "Product Engineer Intern",
+    "location": "New Brighton, MN",
+    "url": "https://www.linkedin.com/jobs/view/4495448182",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:10:28Z"
   },
   {
     "company": "Tactile Medical",
@@ -23266,69 +23392,6 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-12-09T14:05:35Z"
-  },
-  {
-    "company": "Tactile Medical",
-    "role": "Salesforce Software Engineer Intern",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/4496153546",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:06:11Z"
-  },
-  {
-    "company": "Tactile Medical",
-    "role": "Quality Systems Intern",
-    "location": "New Brighton, MN",
-    "url": "https://www.linkedin.com/jobs/view/4495403993",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:01:53Z"
-  },
-  {
-    "company": "Tactile Medical",
-    "role": "Quality Engineer Intern",
-    "location": "New Brighton, MN",
-    "url": "https://www.linkedin.com/jobs/view/4495447317",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:01:53Z"
-  },
-  {
-    "company": "Tactile Medical",
-    "role": "Supply Chain Intern",
-    "location": "New Brighton, MN",
-    "url": "https://www.linkedin.com/jobs/view/4495708762",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:02:30Z"
-  },
-  {
-    "company": "Tactile Medical",
-    "role": "Accounting Intern",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/4495415527",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:05:45Z"
-  },
-  {
-    "company": "Tactile Medical",
-    "role": "Finance Intern",
-    "location": "Minneapolis, MN",
-    "url": "https://www.linkedin.com/jobs/view/4494592466",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T01:35:49Z"
-  },
-  {
-    "company": "Tactile Medical",
-    "role": "Product Engineer Intern",
-    "location": "New Brighton, MN",
-    "url": "https://www.linkedin.com/jobs/view/4495448182",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T01:40:07Z"
   },
   {
     "company": "TAKSHILA Inc",
@@ -23400,7 +23463,7 @@
     "url": "https://www.linkedin.com/jobs/view/4494110725",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:04:45Z"
+    "scanned": "2026-12-10T05:02:02Z"
   },
   {
     "company": "Target",
@@ -23691,6 +23754,15 @@
     "scanned": "2026-08-25T21:24:27Z"
   },
   {
+    "company": "Target",
+    "role": "Operation Manager Intern (Starting Summer 2027) Last Mile Distribution Center - Minneapolis, MN",
+    "location": "Minneapolis, MN",
+    "url": "https://www.linkedin.com/jobs/view/4493264508",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:15:44Z"
+  },
+  {
     "company": "Tarjam",
     "role": "Media Intern",
     "location": "New York, United States",
@@ -23922,7 +23994,7 @@
     "url": "https://www.linkedin.com/jobs/view/4500077576",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:17Z"
+    "scanned": "2026-12-10T05:11:40Z"
   },
   {
     "company": "The Hurst Communications Group Inc.",
@@ -23958,7 +24030,7 @@
     "url": "https://www.linkedin.com/jobs/view/4481895823",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T01:35:59Z"
+    "scanned": "2026-12-10T05:02:10Z"
   },
   {
     "company": "The Minnesota Star Tribune",
@@ -24030,7 +24102,7 @@
     "url": "https://www.linkedin.com/jobs/view/4491203527",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:03Z"
+    "scanned": "2026-12-10T05:10:28Z"
   },
   {
     "company": "The Toro Company",
@@ -24039,7 +24111,7 @@
     "url": "https://www.linkedin.com/jobs/view/4479816269",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:09Z"
+    "scanned": "2026-12-10T05:08:37Z"
   },
   {
     "company": "The Toro Company",
@@ -24048,7 +24120,43 @@
     "url": "https://www.linkedin.com/jobs/view/4485949394",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:19Z"
+    "scanned": "2026-12-10T05:11:42Z"
+  },
+  {
+    "company": "The Toro Company",
+    "role": "Marketing Performance Analytics Intern - The Toro Company",
+    "location": "Hennepin County, MN",
+    "url": "https://www.linkedin.com/jobs/view/4471897006",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:10Z"
+  },
+  {
+    "company": "The Toro Company",
+    "role": "Financial Planning and Analysis Intern - The Toro Company",
+    "location": "Hennepin County, MN",
+    "url": "https://www.linkedin.com/jobs/view/4482868187",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:00Z"
+  },
+  {
+    "company": "The Toro Company",
+    "role": "Marketing, Mass Retail Intern - The Toro Company",
+    "location": "Hennepin County, MN",
+    "url": "https://www.linkedin.com/jobs/view/4485948521",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:02:10Z"
+  },
+  {
+    "company": "The Toro Company",
+    "role": "Mechatronics Engineering Co-Op",
+    "location": "Hennepin County, MN",
+    "url": "https://www.linkedin.com/jobs/view/4475376502",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:10:28Z"
   },
   {
     "company": "The Toro Company",
@@ -24085,42 +24193,6 @@
     "applied": false,
     "source": "linkedin",
     "scanned": "2026-12-09T14:00:22Z"
-  },
-  {
-    "company": "The Toro Company",
-    "role": "Marketing Performance Analytics Intern - The Toro Company",
-    "location": "Hennepin County, MN",
-    "url": "https://www.linkedin.com/jobs/view/4471897006",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:02:52Z"
-  },
-  {
-    "company": "The Toro Company",
-    "role": "Marketing, Mass Retail Intern - The Toro Company",
-    "location": "Hennepin County, MN",
-    "url": "https://www.linkedin.com/jobs/view/4485948521",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:02:52Z"
-  },
-  {
-    "company": "The Toro Company",
-    "role": "Financial Planning and Analysis Intern - The Toro Company",
-    "location": "Hennepin County, MN",
-    "url": "https://www.linkedin.com/jobs/view/4482868187",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T01:35:49Z"
-  },
-  {
-    "company": "The Toro Company",
-    "role": "Mechatronics Engineering Co-Op",
-    "location": "Hennepin County, MN",
-    "url": "https://www.linkedin.com/jobs/view/4475376502",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T01:40:07Z"
   },
   {
     "company": "The Toro Company",
@@ -24273,7 +24345,7 @@
     "url": "https://www.linkedin.com/jobs/view/4487761002",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:08:06Z"
+    "scanned": "2026-12-10T05:15:24Z"
   },
   {
     "company": "The Triana Group, Inc.",
@@ -24520,7 +24592,7 @@
     "url": "https://www.linkedin.com/jobs/view/4473218357",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:11Z"
+    "scanned": "2026-12-10T05:11:05Z"
   },
   {
     "company": "Thrivent",
@@ -24627,7 +24699,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497591182",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:26Z"
+    "scanned": "2026-12-10T05:12:17Z"
   },
   {
     "company": "Trane Technologies",
@@ -24708,7 +24780,7 @@
     "url": "https://www.linkedin.com/jobs/view/4494089106",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:01Z"
+    "scanned": "2026-12-10T05:01:07Z"
   },
   {
     "company": "Treasure Island Resort &amp; Casino",
@@ -25474,7 +25546,7 @@
     "url": "https://www.linkedin.com/jobs/view/4485631483",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-08T15:04:28Z"
+    "scanned": "2026-12-10T04:57:29Z"
   },
   {
     "company": "Valmont Industries, Inc.",
@@ -27489,7 +27561,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497459948",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:01:53Z"
+    "scanned": "2026-12-10T05:01:42Z"
   },
   {
     "company": "Veranex",
@@ -27543,7 +27615,7 @@
     "url": "https://www.linkedin.com/jobs/view/4499044443",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:02:30Z"
+    "scanned": "2026-12-10T05:02:04Z"
   },
   {
     "company": "Vilo",
@@ -27685,7 +27757,7 @@
     "url": "https://www.linkedin.com/jobs/view/4467281558",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:00:10Z"
+    "scanned": "2026-12-10T04:58:04Z"
   },
   {
     "company": "Wall Street Oasis",
@@ -27937,7 +28009,7 @@
     "url": "https://www.linkedin.com/jobs/view/4464240131",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:35Z"
+    "scanned": "2026-12-10T05:10:28Z"
   },
   {
     "company": "WD",
@@ -28198,7 +28270,7 @@
     "url": "https://www.linkedin.com/jobs/view/4475041158",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:06:19Z"
+    "scanned": "2026-12-10T05:11:42Z"
   },
   {
     "company": "Western National Insurance",
@@ -28279,7 +28351,7 @@
     "url": "https://www.linkedin.com/jobs/view/4498120903",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:43Z"
+    "scanned": "2026-12-10T05:10:24Z"
   },
   {
     "company": "Wipfli",
@@ -28454,21 +28526,21 @@
   },
   {
     "company": "WPS\u2014A health solutions company",
-    "role": "Application Intern-Summer 2027",
-    "location": "Minnesota, United States",
-    "url": "https://www.linkedin.com/jobs/view/4498235866",
-    "applied": false,
-    "source": "linkedin",
-    "scanned": "2026-12-09T14:05:47Z"
-  },
-  {
-    "company": "WPS\u2014A health solutions company",
     "role": "Business Analyst Intern-Summer 2027",
     "location": "Minnesota, United States",
     "url": "https://www.linkedin.com/jobs/view/4494411629",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T14:05:47Z"
+    "scanned": "2026-12-10T05:10:26Z"
+  },
+  {
+    "company": "WPS\u2014A health solutions company",
+    "role": "Application Intern-Summer 2027",
+    "location": "Minnesota, United States",
+    "url": "https://www.linkedin.com/jobs/view/4498235866",
+    "applied": false,
+    "source": "linkedin",
+    "scanned": "2026-12-10T05:10:26Z"
   },
   {
     "company": "WPS\u2014A health solutions company",
@@ -28522,7 +28594,7 @@
     "url": "https://www.linkedin.com/jobs/view/4483228104",
     "applied": false,
     "source": "linkedin",
-    "scanned": "2026-12-09T01:40:07Z"
+    "scanned": "2026-12-10T05:10:28Z"
   },
   {
     "company": "WTW",
